@@ -1,0 +1,139 @@
+
+.mi-navbar {
+    background-color: rgb(32, 104, 106);
+    
+}
+.mi-navbar .nav-link {
+    color: white !important;
+    
+}
+.mi-navbar .nav-link:hover {
+    color: #cbd9e6 !important; 
+}
+
+#navbar-Text{
+    width: 200px;
+  margin: 0 auto;
+  color: aliceblue;
+
+}
+img{
+     width: 170px;
+  height: auto;
+}
+.carrito{
+     color: white;
+     margin-right: 50px;
+     
+}
+
+.texto-navbar{
+    color: rgb(255, 255, 255);
+}
+
+.marquee{
+    width: 300px;
+    height: 20px;
+    
+}
+.contenedor-img{
+    position: relative;
+    display: inline-block;
+}
+
+#labradorita{
+    width: 1275px;
+    height: auto;
+}
+
+.btn{
+    position: absolute;
+    top: 70%;
+    left: 70%;
+    
+}
+
+.precio-contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.btn-precio  {
+    padding: 8px 12px;
+    border: 1px solid rgba(77, 77, 77, 0.623);
+    background-color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.precio{ 
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(95, 95, 95);
+}
+
+.lista-carrito {
+    background-color: #f5f5f5;
+    padding: 10px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.lista-carrito p {
+    margin: 5px 0;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #cbd9e6;
+    padding: 40px 0; 
+    width: 100%;
+}
+
+.izquierda, .derecha {
+    text-align: left;
+    flex: 1; 
+    padding: 20px 50px;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer ul li {
+    margin-bottom: 10px; 
+}
+
+@media (max-width: 768px) {
+    .contenedor {
+        flex-direction: column;
+        text-align: center;
+    }
+    .izquierda, .derecha {
+        text-align: center;
+        padding: 20px;
+    }
+}
+.izquierda ul li a {
+    text-decoration: none; 
+    color: #333;          
+    transition: 0.3s;     
+}
+
+
+.izquierda ul li a:hover {
+    color: rgb(32, 104, 106); 
+    text-decoration: underline; 
+}
+
+
+.izquierda ul li {
+    margin-bottom: 12px;
+    list-style: none;
+}
