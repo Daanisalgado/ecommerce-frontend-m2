@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uphoria Joyas</title>
+    <link rel="stylesheet" href="./ASSETS/CSS/style.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+<body> 
+    <!--nav-->
+       
+    <nav class="navbar navbar-expand-lg mi-navbar">
+  <div class="container-fluid">
+    <img src="./ASSETS/IMG/Logo Uphoria.svg" alt="Logo inicio en nav">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+   <div class="collapse navbar-collapse" id="navbarText">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Anillos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Colgantes</a> <!--# significa que el enlace está vacio-->
+        <li class="nav-item">
+          <a class="nav-link" href="#">Aros</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Pulseras</a>
+        </li>
+      </ul>
+       
+      <!--Carrito de compra-->
+       <span class="carrito">🛒 Carrito (<span id="contador">0</span>)</span>
+
+    </div>
+  </div>
+</nav>
+
+<div id="lista-carrito" class="lista-carrito"></div>
+
+<!--Card y fotos de productos, descripción, precios y boton agregar-->
+<div class="row row-cols-1 row-cols-md-2 g-4">
+  <div class="col">
+    <div class="card">
+      <img src="./ASSETS/IMG/libelula.jpg" class="card-img-top" alt="libelula">
+      <div class="card-body">
+        <h5 class="card-title">Colgante Libélula</h5>
+        <p class="card-text">Colgante hecho de Plata 950 en representación de una libélula 
+          símbolo de transformación y conexión con el presente.
+          Amuleto hecho a mano.
+          <ul>
+            <li>El precio incluye cadena de 45 cm.</li>
+          </ul> 
+         <div class="precio-contenedor">
+          <span class="precio"><h4>$44.990</h4></span>
+          <button class="btn-precio btn-outline-dark" onclick="agregarAlCarrito('Colgante Libélula')">Agregar</button>
+          </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card">
+      <img src="./ASSETS/IMG/argollas L.jpg" class="card-img-top" alt="argolla_l">
+      <div class="card-body">
+        <h5 class="card-title">Argollas tamaño L</h5>
+        <p class="card-text"> Con técnica de estampado estas argollas tienen un diseño de 
+          puntitos ideal para llevar el día a día. 
+          Amuleto hecho a mano..</p>
+          <div class="precio-contenedor">
+          <span class="precio"><h4>$45.990</h4></span>
+          <button class="btn-precio btn-outline-dark" onclick="agregarAlCarrito('Argolla tamaño L')">Agregar</button>
+          </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card">
+      <img src="./ASSETS/IMG/alma_roja.jpg" class="card-img-top" alt="alma_roja">
+      <div class="card-body">
+        <h5 class="card-title">Anillo Alma Roja</h5>
+        <p class="card-text"> Hermoso y elegante anillo con un granate rojo intenso, que a la luz muestra
+          su verdadero potencial. Talla 17.
+          Amuleto hecho a mano.</p> 
+         <div class="precio-contenedor">
+         <h4 class="precio">$42.990</h4>
+          <button class="btn-precio btn-outline-dark" onclick="agregarAlCarrito('Anillo Alma Roja')">
+        Agregar
+    </button>
+</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card">
+      <img src="./ASSETS/IMG/encapsulado.jpg" class="card-img-top" alt="encapsulado">
+      <div class="card-body">
+        <h5 class="card-title">Pulsera Flor</h5>
+        <p class="card-text">Pulsera con flor encapsulada en Resina Uv, 4 colores disponibles.
+          Largo de 23 cm.
+        </p>
+          <div class="precio-contenedor">
+          <span class="precio"><h4>$29.990</h4></span>
+          <button class="btn-precio btn-outline-dark" onclick="agregarAlCarrito('Pulsera Flor')">Agregar</button>
+          </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--Footer con información ficticia de marca-->
+<footer>
+  <div class="contenedor">
+    
+    <div class="izquierda">
+        <ul>
+            <li><a href="#">Nosotros</a></li>
+            <li><a href="#">Preguntas frecuentes</a></li>
+            <li><a href="#">Términos y Condiciones</a></li>
+        </ul>
+    </div>
+
+    <div class="derecha">
+        <h5>Contacto</h5>
+        <p>WhatsApp +569 12345678</p>
+        <p>uphoriajoyas@gmail.com</p>
+        <p><a href="https://www.instagram.com/uphoria.cl/">Instagram</a></p>
+    </div>
+
+</div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="./ASSETS/JS/index.js"></script>
+        
+</body>
+</html>
